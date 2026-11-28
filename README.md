@@ -1,12 +1,40 @@
-
 <div align="center">
 
-<img src="assets/profile-banner.gif" alt="HamidOffline — Founder of LinoVPN" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HamidOffline/linovpn/main/docs/logo-dark.png">
+  <img src="https://raw.githubusercontent.com/HamidOffline/linovpn/main/docs/logo-light.png" alt="LinoVPN logo" height="150">
+</picture>
 
-[![LinoVPN](https://img.shields.io/badge/LinoVPN-Secure%20Your%20Freedom-087BDA?style=for-the-badge&logo=shieldsdotio&logoColor=white)](https://github.com/HamidOffline/linovpn)
-[![Telegram](https://img.shields.io/badge/Telegram-Channel-16A7DF?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LinoVPN)
-[![Support](https://img.shields.io/badge/Support-@LinoVPNSup-0A9B82?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LinoVPNSup)
-[![Latest Release](https://img.shields.io/github/v/release/HamidOffline/linovpn?style=for-the-badge&color=1267C4&label=LATEST%20RELEASE)](https://github.com/HamidOffline/linovpn/releases/latest)
+<h1>Hamid Offline</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=20BFFF&center=true&vCenter=true&width=780&lines=Founder+of+LinoVPN;Building+Secure+Networking+Tools;Android+%7C+Android+TV+%7C+Windows;Secure+Your+Freedom" alt="Animated introduction">
+
+<br>
+
+<a href="https://komarev.com/ghpvc/?username=HamidOffline">
+  <img src="https://komarev.com/ghpvc/?username=HamidOffline&style=for-the-badge&color=087BDA&label=PROFILE+VIEWS" alt="Profile views">
+</a>
+<a href="https://github.com/HamidOffline?tab=followers">
+  <img src="https://img.shields.io/github/followers/HamidOffline?style=for-the-badge&logo=github&label=FOLLOWERS&color=16A7DF" alt="GitHub followers">
+</a>
+<a href="https://github.com/HamidOffline/linovpn">
+  <img src="https://img.shields.io/github/stars/HamidOffline/linovpn?style=for-the-badge&logo=github&label=LINOVPN+STARS&color=0A9B82" alt="LinoVPN stars">
+</a>
+<a href="https://github.com/HamidOffline/linovpn/releases/latest">
+  <img src="https://img.shields.io/github/v/release/HamidOffline/linovpn?style=for-the-badge&label=LATEST+RELEASE&color=087BDA" alt="Latest release">
+</a>
+
+<br><br>
+
+<a href="https://github.com/HamidOffline/linovpn">
+  <img src="https://img.shields.io/badge/LinoVPN-Source%20Code-087BDA?style=for-the-badge&logo=github&logoColor=white" alt="LinoVPN source">
+</a>
+<a href="https://t.me/LinoVPN">
+  <img src="https://img.shields.io/badge/Telegram-Channel-16A7DF?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram channel">
+</a>
+<a href="https://t.me/LinoVPNSup">
+  <img src="https://img.shields.io/badge/Support-@LinoVPNSup-0A9B82?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram support">
+</a>
 
 </div>
 
@@ -16,100 +44,158 @@
 
 I'm **Hamid**, creator of **[LinoVPN](https://github.com/HamidOffline/linovpn)** — a smart VPN client for **Android, Android TV, and Windows**.
 
-I focus on VPN engineering, network tools, and building practical software for a more open internet.
+I focus on VPN engineering, network tools, tunneling technologies, DNS diagnostics, and building practical software for a more open internet.
 
 <div align="center">
 
-<img src="assets/lino-logo-animated.gif" alt="Animated LinoVPN logo" width="300">
+<img src="https://skillicons.dev/icons?i=android,windows,linux,docker,git,github,vscode&perline=7" alt="Technology icons">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+<img src="https://img.shields.io/badge/Xray--core-087BDA?style=for-the-badge&logo=github&logoColor=white" alt="Xray core">
+<img src="https://img.shields.io/badge/VPN%20%26%20Networking-0C9EB5?style=for-the-badge&logo=wireguard&logoColor=white" alt="VPN and networking">
+<img src="https://img.shields.io/badge/DNS%20Diagnostics-172B4D?style=for-the-badge&logo=cloudflare&logoColor=white" alt="DNS diagnostics">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
 
 </div>
 
 ---
 
-## 📊 GitHub at a Glance
-
-<div align="center">
-
-<img height="170"
-src="https://github-readme-stats.vercel.app/api?username=HamidOffline&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent&hide_border=true&title_color=20BFFF&icon_color=16C9D8&text_color=C8D7EA&cache_seconds=86400"
-alt="HamidOffline GitHub statistics">
-
-<img height="170"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamidOffline&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=20BFFF&text_color=C8D7EA&cache_seconds=86400"
-alt="Most used languages">
-
-</div>
-
----
-
-## 🏆 GitHub Highlights
-
-<div align="center">
-
-<a href="https://github.com/HamidOffline?tab=followers">
-<img src="https://img.shields.io/github/followers/HamidOffline?style=for-the-badge&logo=github&label=FOLLOWERS&color=087BDA" alt="GitHub followers">
-</a>
-
-<a href="https://github.com/HamidOffline/linovpn">
-<img src="https://img.shields.io/github/stars/HamidOffline/linovpn?style=for-the-badge&logo=github&label=LINOVPN%20STARS&color=16A7DF" alt="LinoVPN stars">
-</a>
-
-<a href="https://github.com/HamidOffline/linovpn/releases/latest">
-<img src="https://img.shields.io/github/v/release/HamidOffline/linovpn?style=for-the-badge&label=LATEST%20RELEASE&color=0A9B82" alt="Latest release">
-</a>
-
-</div>
-
----
-
-## 🐍 Contribution Snake — Animated
-
-Watch the animated snake move through my real GitHub contribution graph.
-
-The animation is automatically regenerated by GitHub Actions.
+## 📊 GitHub Statistics
 
 <div align="center">
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/overview.dark.svg">
+  <img src="./assets/profile-cards/overview.light.svg" width="100%" alt="GitHub overview statistics">
+</picture>
 
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/github-contribution-grid-snake.svg">
+</div>
 
-  <img
-    alt="Animated GitHub contribution snake"
-    src="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/github-contribution-grid-snake.svg"
-    width="100%">
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/contributions.dark.svg">
+  <img src="./assets/profile-cards/contributions.light.svg" width="100%" alt="Contribution streaks and calendar">
+</picture>
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/momentum.dark.svg">
+  <img src="./assets/profile-cards/momentum.light.svg" width="100%" alt="Contribution momentum">
 </picture>
 
 </div>
 
 ---
 
-## 🧊 3D Contribution Calendar
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img
-  src="./profile-3d-contrib/profile-green-animate.svg"
-  alt="Animated 3D GitHub contribution calendar"
-  width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-trophy-dark.svg">
+  <img src="./assets/github-trophy-light.svg" width="100%" alt="GitHub profile trophies">
+</picture>
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## 🧠 Most Used Languages
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/languages.dark.svg">
+  <img src="./assets/profile-cards/languages.light.svg" width="100%" alt="Most used programming languages">
+</picture>
+
+</div>
+
+---
+
+## 📚 Contribution History
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/lifetime.dark.svg">
+  <img src="./assets/profile-cards/lifetime.light.svg" width="100%" alt="Lifetime contribution history">
+</picture>
+
+</div>
+
+## 🧩 Contribution Breakdown
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/composition.dark.svg">
+  <img src="./assets/profile-cards/composition.light.svg" width="100%" alt="Contribution composition">
+</picture>
+
+</div>
+
+## 🕒 Activity Rhythm
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/rhythm.dark.svg">
+  <img src="./assets/profile-cards/rhythm.light.svg" width="100%" alt="Contribution activity rhythm">
+</picture>
+
+</div>
+
+## ⏱️ Commit Cadence
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/cadence.dark.svg">
+  <img src="./assets/profile-cards/cadence.light.svg" width="100%" alt="Commit cadence">
+</picture>
+
+</div>
+
+---
+
+## 🗂️ Top Repositories
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/repositories.dark.svg">
+  <img src="./assets/profile-cards/repositories.light.svg" width="100%" alt="Top repositories by commits">
+</picture>
+
+</div>
+
+## 🚀 Project Portfolio
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-cards/portfolio.dark.svg">
+  <img src="./assets/profile-cards/portfolio.light.svg" width="100%" alt="Project portfolio">
+</picture>
+
+</div>
+
+---
+
+## ⭐ Featured Project — LinoVPN
 
 <div align="center">
 
 <a href="https://github.com/HamidOffline/linovpn">
-<img
-  src="https://github-readme-stats.vercel.app/api/pin/?username=HamidOffline&repo=linovpn&theme=transparent&hide_border=true&title_color=20BFFF&icon_color=16C9D8&text_color=C8D7EA"
-  alt="LinoVPN repository">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=HamidOffline&repo=linovpn&theme=tokyonight&hide_border=true" alt="LinoVPN repository card">
 </a>
 
 </div>
@@ -120,23 +206,64 @@ The animation is automatically regenerated by GitHub Actions.
 
 ---
 
-## 🧰 Technologies & Focus Areas
+## 👻 Pac-Man Contribution Arcade
 
-<p align="center">
+<div align="center">
 
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/pacman-contribution-graph-dark.svg">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/pacman-contribution-graph.svg">
+  <img
+    src="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/pacman-contribution-graph.svg"
+    width="100%"
+    alt="Animated Pac-Man contribution graph">
+</picture>
 
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
+</div>
 
-<img src="https://img.shields.io/badge/Xray--core-087BDA?style=for-the-badge&logo=github&logoColor=white" alt="Xray core">
+## 🐍 Snake Contribution Graph
 
-<img src="https://img.shields.io/badge/VPN%20%26%20Networking-0C9EB5?style=for-the-badge&logo=wireguard&logoColor=white" alt="VPN and networking">
+<div align="center">
 
-<img src="https://img.shields.io/badge/DNS%20Diagnostics-172B4D?style=for-the-badge&logo=cloudflare&logoColor=white" alt="DNS diagnostics">
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/snake-contribution-graph-dark.svg">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/snake-contribution-graph.svg">
+  <img
+    src="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/snake-contribution-graph.svg"
+    width="100%"
+    alt="Animated Snake contribution graph">
+</picture>
 
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions">
+</div>
 
-</p>
+---
+
+## 🧊 3D Contribution Calendar
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./profile-3d-contrib/profile-season-animate.svg">
+  <img
+    src="./profile-3d-contrib/profile-season-animate.svg"
+    width="100%"
+    alt="3D GitHub contribution calendar">
+</picture>
+
+</div>
 
 ---
 
@@ -144,13 +271,20 @@ The animation is automatically regenerated by GitHub Actions.
 
 <div align="center">
 
-[![Telegram Channel](https://img.shields.io/badge/Telegram%20Channel-@LinoVPN-159FD3?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LinoVPN)
+<a href="https://github.com/HamidOffline">
+  <img src="https://img.shields.io/badge/GitHub-HamidOffline-171B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+<a href="https://github.com/HamidOffline/linovpn">
+  <img src="https://img.shields.io/badge/Project-LinoVPN-087BDA?style=for-the-badge&logo=github&logoColor=white" alt="LinoVPN">
+</a>
+<a href="https://t.me/LinoVPN">
+  <img src="https://img.shields.io/badge/Telegram-@LinoVPN-159FD3?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+</a>
+<a href="https://t.me/LinoVPNSup">
+  <img src="https://img.shields.io/badge/Support-@LinoVPNSup-0D987F?style=for-the-badge&logo=telegram&logoColor=white" alt="Support">
+</a>
 
-[![Telegram Support](https://img.shields.io/badge/Telegram%20Support-@LinoVPNSup-0D987F?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LinoVPNSup)
-
-[![GitHub](https://img.shields.io/badge/GitHub-HamidOffline-171B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HamidOffline)
-
-<br>
+<br><br>
 
 **LinoVPN · Secure Your Freedom**
 
