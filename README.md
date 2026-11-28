@@ -81,3 +81,11 @@ Watch Pac-Man play through my real GitHub contribution graph. The graphic is reg
 **LinoVPN · Secure Your Freedom**
 
 </div>
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/github-contribution-grid-snake.svg">
+  <img alt="Pac-Man Contribution Animation"
+    src="https://raw.githubusercontent.com/HamidOffline/HamidOffline/output/github-contribution-grid-snake.svg">
+</picture>
