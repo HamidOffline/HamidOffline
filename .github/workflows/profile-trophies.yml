@@ -1,0 +1,53 @@
+name: Generate GitHub Profile Trophies
+
+on:
+  schedule:
+    - cron: "35 1 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-trophies
+  cancel-in-progress: false
+
+jobs:
+  trophies:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v5
+
+      - name: Create assets directory
+        run: mkdir -p assets
+
+      - name: Generate light trophy card
+        uses: Erik-Donath/github-profile-trophy@feature/generate-svg
+        with:
+          username: HamidOffline
+          output_path: assets/github-trophy-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: flat
+
+      - name: Generate dark trophy card
+        uses: Erik-Donath/github-profile-trophy@feature/generate-svg
+        with:
+          username: HamidOffline
+          output_path: assets/github-trophy-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: algolia
+
+      - name: Commit trophy SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-trophy-light.svg assets/github-trophy-dark.svg
+
+          if git diff --cached --quiet; then
+            echo "Trophy SVGs are already up to date."
+            exit 0
+          fi
+
+          git commit -m "chore(profile): update GitHub trophies"
+          git push
